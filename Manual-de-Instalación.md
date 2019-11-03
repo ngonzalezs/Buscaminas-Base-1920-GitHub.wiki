@@ -11,6 +11,7 @@
 
 ![](https://github.com/ngonzalezs/Buscaminas-Base-1920-GitHub/blob/master/Imagenes%20Buscaminas/img8.PNG)
 
+* El ultimo paso es subirlo a GitKraken
 
 ### Aquí os paso el siguiente enlace para descargar el juego: 
 Una vez descargado , solamente debéis hacer doble click en el ejecutable y listo 👍
