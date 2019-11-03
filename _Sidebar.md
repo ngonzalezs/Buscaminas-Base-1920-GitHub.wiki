@@ -1,3 +1,3 @@
 ![](https://github.com/ngonzalezs/Buscaminas-Base-1920-GitHub/blob/master/Imagenes%20Buscaminas/mina.png)
 * [Manual de Usuario](https://github.com/ngonzalezs/Buscaminas-Base-1920-GitHub/wiki/Manual-de-usuario)
-[https://github.com/ngonzalezs/Buscaminas-Base-1920-GitHub/wiki/Manual-de-Instalaci%C3%B3n](Manual de Instalación)
+[Manual de Instalación](https://github.com/ngonzalezs/Buscaminas-Base-1920-GitHub/wiki/Manual-de-Instalaci%C3%B3n)
