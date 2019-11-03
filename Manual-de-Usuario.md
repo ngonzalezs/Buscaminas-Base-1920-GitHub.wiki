@@ -1,6 +1,6 @@
 - Para empezar, todo tu tablero estará desactivado. Tendrás que darte al botón Go! para empezar a jugar.
 
-
+![](C:\Users\Noah Gonzalez Sanz\eclipse-workspace\Buscaminas-Base-1920-GitHub\Imagenes Buscaminas\img1)
 
 
 - Tras haber dado al botón,se pondrán activables los botones del tablero.
