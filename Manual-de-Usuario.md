@@ -1,7 +1,6 @@
 - Para empezar, todo tu tablero estará desactivado. Tendrás que darte al botón Go! para empezar a jugar.
 
-Imagenes Buscaminas/img1.PNG
-
+![](Imagenes Buscaminas/img1.PNG)
 
 - Tras haber dado al botón,se pondrán activables los botones del tablero.
 
