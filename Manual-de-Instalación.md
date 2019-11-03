@@ -15,4 +15,5 @@
 
 ### Aquí os paso el siguiente enlace para descargar el juego: 
 https://www.dropbox.com/s/tt5og5ufhultln1/buscaminas.jar?dl=0
+
 Una vez descargado , solamente debéis hacer doble click en el ejecutable y listo 👍
