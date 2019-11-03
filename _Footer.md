@@ -1,0 +1,1 @@
+* [Manual Usuario](https://github.com/ngonzalezs/Buscaminas-Base-1920-GitHub/wiki/Manual-de-usuario)
