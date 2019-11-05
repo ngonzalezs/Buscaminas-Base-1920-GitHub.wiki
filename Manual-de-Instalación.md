@@ -14,6 +14,6 @@
 * El ultimo paso es subirlo a GitKraken
 
 ### Aquí os paso el siguiente enlace para descargar el juego: 
-https://www.dropbox.com/s/tt5og5ufhultln1/buscaminas.jar?dl=0
+[Descarga](https://github.com/ngonzalezs/Buscaminas-Base-1920-GitHub/blob/master/buscaminas.jar)
 
 Una vez descargado , solamente debéis hacer doble click en el ejecutable y listo 👍
